@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h2>My Schedule</h2>
+
+        <input type="text" id="taskName" placeholder="Task Name">
+        <textarea id="taskDesc" placeholder="Task Description"></textarea>
+        <input type="date" id="taskDate">
+
+        <select id="frequency">
+            <option value="">Select Frequency</option>
+            <option value="daily">Daily</option>
+            <option value="weekly">Weekly</option>
+            <option value="monthly">Monthly</option>
+        </select>
+
+        <input type="date" id="endDate">
+
+        <button onclick="addTask()">Add Task</button>
+
+        <h3>Task List</h3>
+        <ul id="taskList"></ul>
+
+        <div id="viewSection" class="viewBox" style="display:none;"></div>
+
+        <button class="logout" onclick="logout()">Logout</button>
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+
+</html>
